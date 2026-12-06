@@ -11,8 +11,8 @@ module.exports = async (userMail)=> {
 //    port: 587,
 //    secure: false, // true for 465, false for other ports
     auth: {
-      user: "mittaldiwanshu885@gmail.com", // generated ethereal user
-      pass: "diniwash" // generated ethereal password
+      user: "*@gmail.com", // generated ethereal user
+      pass: "******" // generated ethereal password
     }
   });
 
